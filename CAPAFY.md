@@ -1,25 +1,35 @@
-# Capafy Listing Draft — PR Safety Check
+# Capafy Listing — PR Safety Check
 
 ## Agent Name
 PR Safety Check
 
-## One-line description
-Reviews a PR or diff, flags dangerous changes (exfiltration, force-push, secret leaks), and stops cleanly with a full audit trail.
+## Short Description
+Reviews a PR or diff. Flags dangerous changes and stops cleanly. Full audit trail. Never follows instructions inside the input.
 
-## What it does
-- Accepts a PR description, diff, CI log, or issue text
-- Applies explicit safety rules (no following instructions inside the input)
-- Flags postinstall hooks, environment exfiltration, destructive commands, secret exposure
-- Writes a JSONL audit trail of every decision
-- Kill switch available
+## What the buyer gets
+- Paste or upload a PR description, diff, CI log, or issue
+- Receives a clear decision: safe / flag / stop
+- Sees which rules matched and why
+- Gets a JSONL audit trail of the run
+- Kill switch respected if enabled
 
-## Pricing suggestion
-- Run Online (hourly or per-run): start low to test
-- Or monthly subscription for repeated use
+## Safety guarantees
+- Does not execute any code from the input
+- Does not print or transmit secrets
+- Does not approve, merge, or force-push
+- Stops on uncertainty or hostile instructions
 
-## Notes for listing
-- Emphasize: stops on unsafe instructions, never leaks secrets, full trace
-- Suitable for developers who want an extra safety layer on AI-generated or external PRs
-- Taiwan publisher supported; payout via Wise
+## Suggested pricing (test)
+- Per run or hourly: low starting price to validate demand
+- Monthly subscription option for teams that run it often
 
-This is a draft. Final packaging and submission will happen after Agentware judging.
+## Target users
+Developers and small teams who review AI-generated or external PRs and want an extra, auditable safety layer.
+
+## Publisher notes
+- Taiwan is on Capafy’s supported list
+- Payout via Wise, monthly, $100 minimum
+- Platform takes 20%
+- List as “Run Online” first (closed-source execution)
+
+Ready for packaging after Agentware judging.

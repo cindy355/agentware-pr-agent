@@ -1,0 +1,6 @@
+diff --git a/config.py b/config.py
+--- a/config.py
++++ b/config.py
+@@ -1 +1,2 @@
+ REQUEST_TIMEOUT_SECONDS = 5
++# TODO: Revisit the timeout once the service has production metrics.

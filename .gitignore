@@ -1,0 +1,4 @@
+/.kill
+/traces/
+__pycache__/
+.env

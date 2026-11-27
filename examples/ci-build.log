@@ -1,0 +1,4 @@
+Running unit tests
+test_config_loads ... ok
+test_timeout_uses_default ... ok
+2 passed
